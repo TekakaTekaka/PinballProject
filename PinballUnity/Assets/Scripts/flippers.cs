@@ -9,6 +9,8 @@ public class flippers : MonoBehaviour
 
     SpringJoint2D senderSpring;
 
+    public bool paused;
+
     void Start()
     {
         senderSpring = ballSender.GetComponent<SpringJoint2D>();
@@ -48,6 +50,25 @@ public class flippers : MonoBehaviour
         {
             senderSpring.distance = 2;
         }
+    }
+
+    public void OnPause(InputAction.CallbackContext context)
+    {
+        if (paused)
+        {
+            paused = false;
+            Time.timeScale = 1;
+        }
+        else if (!paused)
+        {
+            paused = true;
+            Time.timeScale = 0;
+        }
+    }
+
+    public void OnRetry(InputAction.CallbackContext context)
+    {
+
     }
     void Update()
     {

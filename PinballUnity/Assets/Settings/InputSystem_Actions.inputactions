@@ -97,7 +97,7 @@
                     "priority": 0
                 },
                 {
-                    "name": "flipperLeftUp",
+                    "name": "FlipperLeftUp",
                     "type": "Button",
                     "id": "246d7aea-0749-47d6-9cf5-d6b0e3587461",
                     "expectedControlType": "",
@@ -107,9 +107,29 @@
                     "priority": 0
                 },
                 {
-                    "name": "flipperRightUp",
+                    "name": "FlipperRightUp",
                     "type": "Button",
                     "id": "a1f56caa-5e68-46f0-8095-fcdfd9c11000",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false,
+                    "priority": 0
+                },
+                {
+                    "name": "Pause",
+                    "type": "Button",
+                    "id": "d83af0ba-fae3-4994-9065-3024c6c5e1c4",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false,
+                    "priority": 0
+                },
+                {
+                    "name": "Retry",
+                    "type": "Button",
+                    "id": "5e5886b3-63ea-4ddf-8a6c-cf57a5abaca7",
                     "expectedControlType": "",
                     "processors": "",
                     "interactions": "",
@@ -510,7 +530,7 @@
                     "interactions": "",
                     "processors": "",
                     "groups": ";Keyboard&Mouse",
-                    "action": "flipperLeftUp",
+                    "action": "FlipperLeftUp",
                     "isComposite": false,
                     "isPartOfComposite": false
                 },
@@ -521,7 +541,7 @@
                     "interactions": "",
                     "processors": "",
                     "groups": ";Keyboard&Mouse",
-                    "action": "flipperLeftUp",
+                    "action": "FlipperLeftUp",
                     "isComposite": false,
                     "isPartOfComposite": false
                 },
@@ -532,7 +552,7 @@
                     "interactions": "",
                     "processors": "",
                     "groups": "",
-                    "action": "flipperRightUp",
+                    "action": "FlipperRightUp",
                     "isComposite": false,
                     "isPartOfComposite": false
                 },
@@ -543,7 +563,40 @@
                     "interactions": "",
                     "processors": "",
                     "groups": "",
-                    "action": "flipperRightUp",
+                    "action": "FlipperRightUp",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "cb354fb0-6ffc-4289-b205-7e17ad57d947",
+                    "path": "<Keyboard>/escape",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";Keyboard&Mouse",
+                    "action": "Pause",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "26e4709b-cf1f-43a4-8f5b-f8d056e7caaa",
+                    "path": "",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Pause",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                },
+                {
+                    "name": "",
+                    "id": "63f41e8c-4342-4f10-9675-0be168b44d54",
+                    "path": "<Keyboard>/r",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": ";Keyboard&Mouse",
+                    "action": "Retry",
                     "isComposite": false,
                     "isPartOfComposite": false
                 }
