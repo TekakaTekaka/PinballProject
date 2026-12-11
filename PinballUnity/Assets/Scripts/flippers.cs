@@ -3,12 +3,15 @@ using UnityEngine.InputSystem;
 
 public class flippers : MonoBehaviour
 {
-    [SerializeField] public GameObject flipperLeft;
-    [SerializeField] public GameObject flipperRight;
+    public GameObject flipperLeft;
+    public GameObject flipperRight;
+    public GameObject ballSender;
+
+    SpringJoint2D senderSpring;
 
     void Start()
     {
-
+        senderSpring = ballSender.GetComponent<SpringJoint2D>();
     }
     public void OnFlipperLeftUp(InputAction.CallbackContext context)
     {
@@ -35,6 +38,17 @@ public class flippers : MonoBehaviour
         }
     }
 
+    public void OnBallSender(InputAction.CallbackContext context)
+    {
+        if (context.started)
+        {
+            senderSpring.distance = 5;
+        }
+        if (context.canceled)
+        {
+            senderSpring.distance = 2;
+        }
+    }
     void Update()
     {
 
